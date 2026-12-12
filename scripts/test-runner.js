@@ -92,7 +92,9 @@ function spawnDenoTest(filePath, isQuiet) {
 
     child.on("close", (code) => {
       const result = { passed: 0, failed: 0, error: null };
-      const summaryMatch = (stdout + "\n" + stderr).match(/(\d+)\s+passed(?:\s+\(\d+\s+steps\))?\s*\|\s*(\d+)\s+failed/);
+      const summaryMatch = (stdout + "\n" + stderr).match(
+        /(\d+)\s+passed(?:\s+\(\d+\s+steps\))?\s*\|\s*(\d+)\s+failed/
+      );
 
       if (summaryMatch) {
         result.passed = parseInt(summaryMatch[1], 10);
