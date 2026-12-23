@@ -2,7 +2,7 @@
 title: Survey (Kudocracy.Survey)
 author: unknown
 date: "2026-06-30"
-last_modified_at: "2026-11-13"
+last_modified_at: "2026-12-23"
 document_role: source
 document_kind: documentation
 visibility: public
@@ -33,10 +33,7 @@ Une plateforme de consultation citoyenne pour les élections municipales de Cort
 incluant une IA conversationnelle, un wiki collaboratif et un système de propositions citoyennes
 (Kudocratie).
 
-**Statut du prototype :** l'ancienne adresse `http://lepp.fr/` ne résout pas en DNS lors du contrôle
-du 13 novembre 2026. Ce dépôt reste accessible comme source historique du prototype ; ne pas
-présenter l'ancienne URL comme un service disponible. La migration vers la plateforme Inseme est
-suivie par [inseme #59](https://github.com/JeanHuguesRobert/inseme/issues/59).
+**Statut — 23 décembre 2026 :** [U Pertitellu](https://pertitellu.baronsmariani.org/) dispose de nouveau d'un site documentaire public à Corte, hébergé sur Fracta2. Il donne accès à 41 PDF municipaux historiques et quatre travaux documentaires. Ce dépôt reste la source historique du prototype Survey ; ses fonctions interactives sont à restaurer dans Inseme, et non à réactiver dans le runtime historique. L'ancien domaine `lepp.fr` est abandonné. La migration est suivie par [Inseme #59](https://github.com/JeanHuguesRobert/inseme/issues/59).
 
 ## Orientation & Écosystème Cogentia
 
